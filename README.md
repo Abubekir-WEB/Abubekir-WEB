@@ -1,4 +1,4 @@
-# 💫 About Me:
+👋 Hey There! I'm Abubekir Aliyi:
 ### 👨‍💻 About Me<br><br>- 🔭 I'm currently working on **Alizon**, an e-commerce platform, and exploring other full-stack projects.<br>- 👯 I'm looking to collaborate on **interesting open-source projects and innovative software ideas**.<br>- 🤝 I'm always open to learning from experienced developers and improving my engineering skills.<br>- 🌱 I'm currently learning **Next.js, PostgreSQL, System Design, AI Integration, and Web Security**.<br>- 💬 Ask me about **JavaScript, React, Node.js, Express, MongoDB, and Full-Stack Development**.<br>- ⚡ Fun fact: I'm a self-taught developer from **Ethiopia 🇪🇹** who enjoys figuring out how things work behind the scenes and turning ideas into real projects.
 
 
